@@ -1455,8 +1455,9 @@
       reader.readAsDataURL(file);
     });
 
-    setLanguage("ar");
+ setLanguage("ar");
     applyImages();
+    if (typeof fixMenuLogos === "function") fixMenuLogos();
   </script>
 </body>
 </html>
